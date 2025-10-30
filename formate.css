@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(175, 138, 138);
+}
+.sub{
+    font-size: xx-large;
+    color: blue;
+    text-decoration: underline;
+}
+.bb{
+    display: flex;
+    justify-content: space-between;
+}
